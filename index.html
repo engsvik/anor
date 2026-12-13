@@ -23,7 +23,8 @@
     .lankar { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap }
     .knapp { display:inline-block; padding:.45rem .8rem; border-radius:.4rem; font-weight:650 }
     .kort .knapp { color:var(--gren); border:1px solid var(--gren) }
-    .karta { background:#23465d; color:#fff }
+    .kort.karta { --gren: #000 }
+    .kort.karta .knapp { background: transparent }
     @media (max-width: 34rem) { .tavlor { grid-template-columns: 1fr } }
   </style>
 </head>
@@ -45,9 +46,13 @@
       </div>
     </section>
     <section id="karta" aria-labelledby="karta-rubrik">
-      <h2 id="karta-rubrik">Karta födelseplatser och flyttar till Öland</h2>
-      <p>Anornas födelseplatser är placerade som markörer invid by eller boställe och inte på exakt fastighet eller adress. Markörer och flyttlinjer är klickbara för inforuta.</p>
-      <a class="knapp karta" href="./karta.html">Öppna släktkartan</a>
+      <div class="tavlor">
+        <article class="kort karta">
+          <h2 id="karta-rubrik">Karta</h2>
+          <p>Markörer är placerade intill by eller boställe som är angivet som födelseplats i arkiven men inte på exakt fastighet eller adress. Flyttlinjer anger flyttar från fastlandet till Öland. Markörer och linjer är klickbara för info.</p>
+          <a class="knapp karta" href="./karta.html">Öppna släktkartan</a>
+        </article>
+      </div>
     </section>
   </main>
 </body>

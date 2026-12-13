@@ -49,6 +49,7 @@
   <nav aria-label="Navigering">
     <a href="../">Hem</a>
     <a href="../karta.html">Karta</a>
+   <button id="centrera" type="button">Centrera Sara</button>
     <a href="./sara.pdf" target="_blank" rel="noopener">Öppna som PDF</a>
   </nav>
   <p class="eyebrow">Antavla fem generationer</p>
@@ -357,6 +358,7 @@
     }
     window.scrollTo({ top, behavior: 'instant' });
   }
+  document.getElementById('centrera').addEventListener('click', () => centreraProband());
   window.addEventListener('load', () => {
     const navigation = performance.getEntriesByType('navigation')[0];
     if (location.hash || (navigation && navigation.type === 'back_forward')) return;

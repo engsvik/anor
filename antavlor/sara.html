@@ -36,7 +36,17 @@
     @page { size:A4 landscape; margin:8mm }
   }
 
-  nav { position: sticky; top: 0; z-index: 1; background: #f7f6f1; padding-top: .55rem }
+  nav { padding-top: .55rem }
+
+@media screen {
+  .antavla-huvud {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #f7f6f1;
+    padding-bottom: .35rem;
+  }
+}
   #centrera { font: inherit; color: var(--accent); background: transparent; padding: .2rem .55rem;
     border: 1px solid currentColor; border-radius: .35rem; cursor: pointer }
   #centrera:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
@@ -46,15 +56,16 @@
 </head>
 <body>
 <main>
+ <header class="antavla-huvud">
   <nav aria-label="Navigering">
     <a href="../">Hem</a>
     <a href="../karta.html">Karta</a>
-   <button id="centrera" type="button">Centrera Sara</button>
     <a href="./sara.pdf" target="_blank" rel="noopener">Öppna som PDF</a>
+   <button id="centrera" type="button">Centrera</button>
   </nav>
   <p class="eyebrow">Antavla fem generationer</p>
-  <h1>Sara Brita Kristina Olsson Johansson</h1>
-
+  <h2>Sara Brita Kristina Olsson Johansson</h2>
+</header>
   <section class="diagram" aria-label="Grafisk antavla">
     <div class="pan" tabindex="0" aria-label="Antavla. Rulla i sidled för att se hela tavlan.">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="6 20.25 829.888 533.25" aria-label="Antavla för Sara Brita Kristina Olsson Johansson" xml:space="preserve">

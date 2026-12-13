@@ -357,7 +357,6 @@
     }
     window.scrollTo({ top, behavior: 'instant' });
   }
-  document.getElementById('centrera').addEventListener('click', () => centreraProband());
   window.addEventListener('load', () => {
     const navigation = performance.getEntriesByType('navigation')[0];
     if (location.hash || (navigation && navigation.type === 'back_forward')) return;

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Anor – Sara och Yngve</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f7f6f1; color: #242d32; font: 1rem/1.55 system-ui, sans-serif }
+    main { max-width: 53rem; margin: auto; padding: 2rem 1.25rem 3rem }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 .4rem; line-height: 1.1 }
+    h2 { font-size: 1.5rem; margin: 0 0 .55rem }
+    h3 { font-size: 1.22rem; margin: 0 0 .45rem }
+    p { margin: 0 0 .8rem; color: #45555e }
+    section + section { margin-top: 1.65rem; border-top: 1px solid #dcded7; padding-top: 1.2rem }
+    a { color: #23465d; text-underline-offset: .2em }
+    a:focus-visible { outline: 3px solid #23465d; outline-offset: 4px }
+    .tavlor { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; margin-top: 1rem }
+    .kort { background: white; border: 1px solid #dfdfd8; border-top: 4px solid var(--gren); border-radius: .55rem; padding: 1rem }
+    .sara { --gren: #9c3550 }
+    .yngve { --gren: #31569f }
+    .lankar { display: flex; gap: .5rem 1.25rem; flex-wrap: wrap }
+    .knapp { display:inline-block; padding:.45rem .8rem; border-radius:.4rem; font-weight:650 }
+    .kort .knapp { color:var(--gren); border:1px solid var(--gren) }
+    .karta { background:#23465d; color:#fff }
+    @media (max-width: 34rem) { .tavlor { grid-template-columns: 1fr } }
+  </style>
+</head>
+<body>
+  <main>
+    <section id="antavlor" aria-labelledby="rubrik">
+      <h1 id="rubrik">Antavlor</h1>
+      <p>Följ Saras och Yngves anor i fem generationer.</p>
+      <div class="tavlor">
+        <article class="kort sara">
+          <h2>Saras antavla</h2>
+          <a class="knapp" href="./antavlor/sara.html">Öppna Saras antavla</a>
+        </article>
+        <article class="kort yngve">
+          <h2>Yngves antavla</h2>
+          <a class="knapp" href="./antavlor/yngve.html">Öppna Yngves antavla</a>
+        </article>
+      </div>
+    </section>
+    <section id="pdf" aria-labelledby="pdf-rubrik">
+      <h2 id="pdf-rubrik">Antavlor som PDF</h2>
+      <p>För utskrift eller för att spara en kopia. Öppnas i ny flik.</p>
+      <div class="lankar">
+        <a href="./antavlor/sara.pdf" target="_blank" rel="noopener">Saras antavla (PDF)</a>
+        <a href="./antavlor/yngve.pdf" target="_blank" rel="noopener">Yngves antavla (PDF)</a>
+      </div>
+    </section>
+    <section id="karta" aria-labelledby="karta-rubrik">
+      <h2 id="karta-rubrik">Släktkarta</h2>
+      <p>Se anornas födelseplatser och följ flyttlinjerna.</p>
+      <a class="knapp karta" href="./karta.html">Öppna släktkartan</a>
+    </section>
+  </main>
+</body>
+</html>

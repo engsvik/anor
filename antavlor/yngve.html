@@ -35,8 +35,17 @@
     svg { min-width:0 }
     @page { size:A4 landscape; margin:8mm }
   }
+  nav { padding-top: .55rem }
 
-  nav { position: sticky; top: 0; z-index: 1; background: #f7f6f1; padding-top: .55rem }
+   @media screen {
+     .antavla-huvud {
+       position: sticky;
+       top: 0;
+       z-index: 1;
+       background: #f7f6f1;
+       padding-bottom: .35rem;
+   }
+}
   #centrera { font: inherit; color: var(--accent); background: transparent; padding: .2rem .55rem;
     border: 1px solid currentColor; border-radius: .35rem; cursor: pointer }
   #centrera:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
@@ -46,14 +55,16 @@
 </head>
 <body>
 <main>
+ <header class="antavla-huvud">
   <nav aria-label="Navigering">
     <a href="../">Hem</a>
     <a href="../karta.html">Karta</a>
     <a href="./yngve.pdf" target="_blank" rel="noopener">Öppna som PDF</a>
+    <button id="centrera" type="button">Centrera</button>
   </nav>
   <p class="eyebrow">Antavla fem generationer</p>
   <h1>Yngve Albrekt Harald Johansson</h1>
-
+</header>
   <section class="diagram" aria-label="Grafisk antavla">
     <div class="pan" tabindex="0" aria-label="Antavla. Rulla i sidled för att se hela tavlan.">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="4.263 11.859 711.493 366.643" aria-label="Antavla för Yngve Albrekt Harald Johansson" xml:space="preserve">
@@ -342,7 +353,8 @@
     }
     window.scrollTo({ top, behavior: 'instant' });
   }
-  window.addEventListener('load', () => {
+ document.getElementById('centrera').addEventListener('click', () => centreraProband()); 
+ window.addEventListener('load', () => {
     const navigation = performance.getEntriesByType('navigation')[0];
     if (location.hash || (navigation && navigation.type === 'back_forward')) return;
     requestAnimationFrame(() => centreraProband(true));

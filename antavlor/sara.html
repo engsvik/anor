@@ -52,6 +52,15 @@
   #centrera:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
   #landningsyta { height: 0 }
   @media print { #landningsyta { display: none } }
+ .mobiltips {
+  display: none;
+}
+
+@media screen and (max-width: 600px) {
+  .mobiltips {
+    display: block;
+  }
+}
 </style>
 </head>
 <body>
@@ -347,6 +356,7 @@
     </div>
     <p class="legend"> * född · ⚭ vigd · † död</p>
   </section>
+  <p class="mobiltips">Svep uppåt, nedåt och i sidled för att se hela antavlan. Länkat datum öppnar källan i arkiven.</p>
   <div id="landningsyta" aria-hidden="true"></div>
 </main>
 

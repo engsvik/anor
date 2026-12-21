@@ -10,8 +10,8 @@
     }
 
     const groups = [
-        { name: 'Saras anor', color: '#b8415b', layer: lyr_slaktkartasara_fodelseplatser_3 },
-        { name: 'Yngves anor', color: '#365ca9', layer: lyr_slaktkartayngve_fodelseplatser_4 }
+        { name: 'Saras anor (31/31)', color: '#b8415b', layer: lyr_slaktkartasara_fodelseplatser_3 },
+        { name: 'Yngves anor (25/31)', color: '#365ca9', layer: lyr_slaktkartayngve_fodelseplatser_4 }
     ];
     for (const group of groups) {
         const cluster = group.layer.getSource();
